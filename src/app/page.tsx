@@ -1,9 +1,14 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 export default function Home() {
   const [number, setNumber] = useState(6);
+
+  useEffect(() => {
+    const utterance = new SpeechSynthesisUtterance("six");
+    window.speechSynthesis.speak(utterance);
+  }, []);
 
   const handleTap = () => {
     const newNumber = number === 6 ? 7 : 6;
