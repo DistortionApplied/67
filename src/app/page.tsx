@@ -20,9 +20,12 @@ export default function Home() {
 
   return (
     <main
-      className="min-h-screen bg-neutral-900 flex items-center justify-center cursor-pointer"
+      className="min-h-screen bg-neutral-900 flex flex-col items-center justify-center cursor-pointer"
       onClick={handleTap}
     >
+      <div className="text-white text-2xl mb-8 select-none">
+        Tap the screen...
+      </div>
       <div className="text-white text-9xl font-bold select-none">
         {number}
       </div>
