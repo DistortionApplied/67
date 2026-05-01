@@ -14,7 +14,7 @@ The template has been extended into a tapper app that displays alternating numbe
 - [x] ESLint configuration
 - [x] Memory bank documentation
 - [x] Recipe system for common features
-- [x] Implemented tapper app with alternating numbers 6/7 and speech synthesis
+- [x] Implemented tapper app with alternating numbers 6/7 and speech synthesis on load and taps
 
 ## Current Structure
 
@@ -86,4 +86,4 @@ export async function GET() {
 | Date | Changes |
 |------|---------|
 | Initial | Template created with base setup |
-| 2026-05-01 | Implemented tapper app with number alternation and speech synthesis |
+| 2026-05-01 | Implemented tapper app with number alternation and speech synthesis on load and taps |
