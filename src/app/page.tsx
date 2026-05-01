@@ -1,3 +1,26 @@
+"use client";
+
+import { useState } from "react";
+
 export default function Home() {
-  return <main className="min-h-screen bg-neutral-900" />;
+  const [number, setNumber] = useState(6);
+
+  const handleTap = () => {
+    const newNumber = number === 6 ? 7 : 6;
+    setNumber(newNumber);
+
+    const utterance = new SpeechSynthesisUtterance(newNumber === 6 ? "six" : "seven");
+    window.speechSynthesis.speak(utterance);
+  };
+
+  return (
+    <main
+      className="min-h-screen bg-neutral-900 flex items-center justify-center cursor-pointer"
+      onClick={handleTap}
+    >
+      <div className="text-white text-9xl font-bold select-none">
+        {number}
+      </div>
+    </main>
+  );
 }
